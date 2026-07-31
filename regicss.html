@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #outer
+        {
+            height:1000px;
+            width:100%;
+            border:1px solid red;
+            background-image:url('cc.png');
+            background-size:cover;
+        }
+        #innerbox
+        {
+            height:600px;
+            width:500px;
+            box-shadow:10px 5px 20px 10px green inset;
+            border-radius:100px;
+            margin-left:30px;
+            background-color:rgba(123,155,0,0.4);
+            padding:0px;
+        }
+        input
+        {
+            height:40px;
+            width:350px;
+            margin:10px;
+            border-radius:50px;
+            font-size:15px;
+            color:red;
+            border:3px black solid;
+            background-color:transparent;
+            border:4px black solid;
+        }
+        button{
+            height:40px;
+            width:250px;
+            background:rgb(187, 6, 115);
+            margin-top:20px;
+            border-radius:50px;
+            color:white;
+            font-size:20px;
+        }
+    </style>
+</head>
+<body>
+    <div id="outer">
+        <marquee behavior="alternate" scrollamount="20">
+            <i style="color:green;font-size:60px"></i>REGISTRATION FORM</i>
+        </marquee>
+        <div id="innerbox"><br><br>
+            <center>
+        <input type="text" placeholder="Enter name"><br>
+        <input type="text" placeholder="Enter Father's name"><br>
+        <input type="text" placeholder="Enter Mother's name"><br>
+        <input type="NUmber" placeholder="Enter Mobile no"><br>
+        <input type="text" placeholder="email"><br>
+        <button type="submit">Record save</button><br>
+        <button type="RESET">RESET save</button>
+
+    </center></div>
+    </div>
+</body>
+</html>
